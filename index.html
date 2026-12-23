@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ADU STEM Education Center learning portal">
+  <title>ADU STEM | Learning Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark">ADU<br><small>STEM</small></span>
+      <span><strong>ADU.EDU.ET.STEM</strong><small>STEM EDUCATION CENTER · ADIGRAT, TIGRAY</small></span>
+    </a>
+    <nav><a href="#about">About</a><a href="#areas">STEM Areas</a><a class="nav-login" href="#portal">Login / Sign Up</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">LEARN · INNOVATE · EXCEL</span>
+        <h1>Building tomorrow<br>through <em>STEM education.</em></h1>
+        <p>Welcome to the ADU STEM learning portal. Explore science, technology, engineering and mathematics learning.</p>
+        <a class="primary-link" href="#portal">Enter Learning Portal <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="STEM learning illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="science-card"><span>✦</span><b>STEM</b><small>Ideas become innovation</small></div>
+        <div class="float-chip chip-a">π</div><div class="float-chip chip-b">⚙</div><div class="float-chip chip-c">⌘</div>
+      </div>
+    </section>
+
+    <section class="areas" id="areas">
+      <article><span class="area-icon">⚗</span><b>Science</b><small>Discover and investigate</small></article>
+      <article><span class="area-icon">⌘</span><b>Technology</b><small>Create with digital tools</small></article>
+      <article><span class="area-icon">⚙</span><b>Engineering</b><small>Design and build solutions</small></article>
+      <article><span class="area-icon">π</span><b>Mathematics</b><small>Think logically and solve</small></article>
+    </section>
+
+    <section class="portal-section" id="portal">
+      <div class="section-heading">
+        <span class="eyebrow">YOUR LEARNING SPACE</span>
+        <h2>Learning portal</h2>
+        <p>Students can create an account. Teacher and administrator accounts are created by the school administrator.</p>
+      </div>
+      <div class="portal-card">
+        <div class="tabs" role="tablist">
+          <button class="tab active" id="login-tab" type="button">Login</button>
+          <button class="tab" id="signup-tab" type="button">Student Sign Up</button>
+        </div>
+        <div id="notice" class="notice" role="status" aria-live="polite"></div>
+        <form id="login-form">
+          <label for="login-role">Account type</label>
+          <select id="login-role" required>
+            <option value="student">Student</option>
+            <option value="teacher">Teacher</option>
+            <option value="admin">Administrator</option>
+          </select>
+          <label for="login-email">Email address</label>
+          <input id="login-email" type="email" autocomplete="username" placeholder="name@example.com" required>
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" autocomplete="current-password" placeholder="Enter your password" required minlength="8">
+          <button class="submit" type="submit">Login securely</button>
+          <button class="text-button" id="reset-password" type="button">Forgot password?</button>
+        </form>
+        <form id="signup-form" hidden>
+          <label for="signup-name">Student full name</label>
+          <input id="signup-name" type="text" autocomplete="name" placeholder="Your full name" required maxlength="80">
+          <label for="signup-grade">Grade</label>
+          <select id="signup-grade" required>
+            <option value="">Choose your grade</option><option>9</option><option>10</option><option>11</option><option>12</option>
+          </select>
+          <label for="signup-email">Email address</label>
+          <input id="signup-email" type="email" autocomplete="email" placeholder="name@example.com" required>
+          <label for="signup-password">Create password</label>
+          <input id="signup-password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8">
+          <button class="submit" type="submit">Create student account</button>
+          <p class="form-note">For account safety, public sign-up creates student accounts only. Teachers and administrators must receive accounts from the school administrator.</p>
+        </form>
+        <div id="dashboard" hidden>
+          <div class="welcome-icon">✓</div>
+          <h3 id="welcome-title">Welcome</h3>
+          <p id="welcome-text">You are signed in.</p>
+          <button class="submit" id="logout-button" type="button">Log out</button>
+        </div>
+      </div>
+      <p class="security-note">Your password is handled by the authentication provider and is not stored in this website's files.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div><span class="eyebrow">ABOUT ADU STEM</span><h2>Learning for a better future.</h2></div>
+      <p>ADU.EDU.ET.STEM is a STEM education center in Adigrat, Tigray, Ethiopia, focused on helping learners explore Science, Technology, Engineering and Mathematics.</p>
+    </section>
+  </main>
+
+  <footer><strong>ADU.EDU.ET.STEM</strong><span>Adigrat, Tigray, Ethiopia</span><span>Learn · Innovate · Excel</span></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
